@@ -4,5 +4,6 @@ public class ScoreKeeper
 
     public void Collect()
     {
+        Score++;
     }
 }
