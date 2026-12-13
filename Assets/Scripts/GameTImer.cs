@@ -10,5 +10,9 @@ public class GameTimer
 
     public void Tick(float deltaTime)
     {
+        if (IsFinished) return;
+
+        TimeLeft -= deltaTime;
+        if (TimeLeft < 0f) TimeLeft = 0f;
     }
 }
