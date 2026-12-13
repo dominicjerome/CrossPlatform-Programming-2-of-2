@@ -1,3 +1,4 @@
+using Application = UnityEngine.Device.Application;
 using UnityEngine;
 
 // Hides things like the on-screen joystick on PC

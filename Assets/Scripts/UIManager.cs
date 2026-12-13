@@ -10,6 +10,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] GameObject winPanel;
     [SerializeField] TMP_Text winText;
     [SerializeField] GameObject gameOverPanel;
+    [SerializeField] GameObject joystick;
 
     void Awake()
     {
@@ -32,11 +33,13 @@ public class UIManager : MonoBehaviour
     {
         pausePanel.SetActive(show);
         pauseButton.SetActive(!show);
+        SetJoystick(!show);
     }
 
     public void ShowEndScreen(bool won, int score, float timeLeft)
     {
         pauseButton.SetActive(false);
+        SetJoystick(false);
 
         if (won)
         {
@@ -46,6 +49,15 @@ public class UIManager : MonoBehaviour
         else
         {
             gameOverPanel.SetActive(true);
+        }
+    }
+
+    // Only touch the joystick on phones, so it never appears on PC
+    void SetJoystick(bool show)
+    {
+        if (joystick != null && UnityEngine.Device.Application.isMobilePlatform)
+        {
+            joystick.SetActive(show);
         }
     }
 }
