@@ -419,12 +419,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2026040216}
+  m_Father: {fileID: 1248555965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 186}
+  m_SizeDelta: {x: -1640.3, y: -1011.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &155824198
 MonoBehaviour:
@@ -1737,9 +1737,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 257303769}
   - {fileID: 922280011}
   - {fileID: 1669502081}
-  - {fileID: 257303769}
   m_Father: {fileID: 1080941104}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2604,7 +2604,7 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 922280013}
+  m_TargetGraphic: {fileID: 659184464}
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
@@ -3034,9 +3034,9 @@ RectTransform:
   m_Children:
   - {fileID: 1064478361}
   - {fileID: 120462945}
-  - {fileID: 1368439167}
   - {fileID: 508469797}
   - {fileID: 1248555965}
+  - {fileID: 1368439167}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3426,6 +3426,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 155824197}
   - {fileID: 2026040216}
   - {fileID: 854547997}
   - {fileID: 339466883}
@@ -3918,8 +3919,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 155824197}
+  m_Children: []
   m_Father: {fileID: 1248555965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -3967,7 +3967,7 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 2026040218}
+  m_TargetGraphic: {fileID: 659184464}
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
