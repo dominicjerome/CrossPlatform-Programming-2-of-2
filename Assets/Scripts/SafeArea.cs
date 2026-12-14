@@ -1,3 +1,4 @@
+using Screen = UnityEngine.Device.Screen;
 using UnityEngine;
 
 // Keeps UI inside the phone's safe area (away from the punch-hole camera)
